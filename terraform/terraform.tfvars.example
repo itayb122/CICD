@@ -1,0 +1,17 @@
+# ============================================
+# TERRAFORM VARIABLES - EDIT THIS FILE!
+# ============================================
+
+# AWS Region (Frankfurt is close to Israel)
+aws_region = "eu-central-1"
+
+# Project name (used for naming all resources)
+project_name = "itay-cicd-demo"
+
+# EC2 Instance type (t2.micro is FREE TIER!)
+instance_type = "t2.micro"
+
+# SSH Key name - IMPORTANT: Change this to YOUR key name!
+# You must create this key in AWS Console first:
+# EC2 → Key Pairs → Create Key Pair
+key_name = "your-key-name-here"

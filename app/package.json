@@ -1,0 +1,24 @@
+{
+  "name": "cicd-demo-app",
+  "version": "1.0.0",
+  "description": "CI/CD Demo Application for Jenkins Pipeline",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "author": "Itay Benhamou",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/itayb122/jenkins-cicd-demo"
+  },
+  "keywords": [
+    "cicd",
+    "jenkins",
+    "docker",
+    "aws",
+    "terraform",
+    "devops"
+  ]
+}
