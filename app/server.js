@@ -315,13 +315,13 @@ function generateHTML() {
 }
 
 server.listen(PORT, () => {
-  console.log(\`
+  console.log(`
 ╔════════════════════════════════════════════╗
 ║     🚀 CI/CD Demo App Running!             ║
 ╠════════════════════════════════════════════╣
-║  URL:    http://localhost:\${PORT}           ║
-║  Build:  #\${BUILD_NUMBER}                   ║
-║  Time:   \${BUILD_TIMESTAMP}                 ║
+║  URL:    http://localhost:${PORT}           ║
+║  Build:  #${BUILD_NUMBER}                   ║
+║  Time:   ${BUILD_TIMESTAMP}                 ║
 ╚════════════════════════════════════════════╝
-  \`);
+  `);
 });
